@@ -2,7 +2,7 @@
   "name": "Planilla Académica",
   "short_name": "Planilla",
   "description": "Gestión de notas, seguimiento y rasgos para educación secundaria en Venezuela",
-  "start_url": "./planilla_academica.html",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
